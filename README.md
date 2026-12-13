@@ -28,6 +28,9 @@
 
 ### 📁 Лабораторная работа №3 (lab0302). Пользовательский интерфейс в Jetpack Compose. Базовые компоненты
 - Задание: [0302_lab.md](other/tasks/0302_lab.md)
+- Отчет: [README.md](lab0302/README.md)
+- Исходный код: [MainActivity.kt](lab0302/app/src/main/java/com/example/profile/MainActivity.kt), [User.kt](lab0302/app/src/main/java/com/example/profile/data/User.kt), [ProfileScreen.kt](lab0302/app/src/main/java/com/example/profile/ui/ProfileScreen.kt), [ActionButtons.kt](lab0302/app/src/main/java/com/example/profile/ui/components/ActionButtons.kt), [Avatar.kt](lab0302/app/src/main/java/com/example/profile/ui/components/Avatar.kt), [ProfileInfo.kt](lab0302/app/src/main/java/com/example/profile/ui/components/ProfileInfo.kt), [Theme.kt](lab0302/app/src/main/java/com/example/profile/ui/theme/Theme.kt)
+- Скриншоты: [screenshots/](lab0302/screenshots/)
 
 ### 📁 Лабораторная работа №4 (lab0402). Навигация и жизненный цикл Activity в Jetpack Compose
 - Задание: [0402_lab.md](other/tasks/0402_lab.md)
