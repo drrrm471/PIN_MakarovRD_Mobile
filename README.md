@@ -41,6 +41,9 @@
 
 ### 📁 Лабораторная работа №5 (lab0502). Архитектура Android-приложений. MVVM и StateFlow
 - Задание: [0502_lab.md](other/tasks/0502_lab.md)
+- Отчет: [README.md](lab0502/README.md)
+- Исходный код: [MainActivity.kt](lab0502/app/src/main/java/com/example/counter/MainActivity.kt), [CounterState.kt](lab0502/app/src/main/java/com/example/counter/data/CounterState.kt), [CounterScreen.kt](lab0502/app/src/main/java/com/example/counter/ui/CounterScreen.kt), [Theme.kt](lab0502/app/src/main/java/com/example/counter/ui/theme/Theme.kt), [CounterViewModel.kt](lab0502/app/src/main/java/com/example/counter/viewmodel/CounterViewModel.kt)
+- Скриншоты: [screenshots/](lab0502/screenshots/)
 
 ### 📁 Лабораторная работа №6 (lab0602). Локальное хранилище данных. Room Persistence Library
 - Задание: [0602_lab.md](other/tasks/0602_lab.md)
