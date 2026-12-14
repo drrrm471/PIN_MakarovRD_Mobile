@@ -34,6 +34,10 @@
 
 ### 📁 Лабораторная работа №4 (lab0402). Навигация и жизненный цикл Activity в Jetpack Compose
 - Задание: [0402_lab.md](other/tasks/0402_lab.md)
+- Отчет: [README.md](lab0402/README.md)
+- Исходный код: [MainActivity.kt](lab0402/app/src/main/java/com/example/navigation/MainActivity.kt), [DetailCard.kt](lab0402/app/src/main/java/com/example/navigation/components/DetailCard.kt), [UserCard.kt](lab0402/app/src/main/java/com/example/navigation/components/UserCard.kt), [User.kt](lab0402/app/src/main/java/com/example/navigation/data/User.kt), [NavGraph.kt](lab0402/app/src/main/java/com/example/navigation/navigation/NavGraph.kt), [EditScreen.kt](lab0402/app/src/main/java/com/example/navigation/screens/EditScreen.kt), [UserDetailScreen.kt](lab0402/app/src/main/java/com/example/navigation/screens/UserDetailScreen.kt), [UserListScreen.kt](lab0402/app/src/main/java/com/example/navigation/screens/UserListScreen.kt), [Theme.kt](lab0402/app/src/main/java/com/example/navigation/theme/Theme.kt)
+- Скриншоты: [screenshots/](lab0402/screenshots/)
+- Журнал жизненного цикла: [logcat.txt](lab0402/logcat.txt)
 
 ### 📁 Лабораторная работа №5 (lab0502). Архитектура Android-приложений. MVVM и StateFlow
 - Задание: [0502_lab.md](other/tasks/0502_lab.md)
