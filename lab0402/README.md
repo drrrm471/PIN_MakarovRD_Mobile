@@ -894,24 +894,7 @@ Modifier.clickable вызывает onClick. В UserListScreen обработч�
 
 rememberSaveable с LazyListState.Saver восстанавливает индекс и смещение списка. Имена хранятся в SavedStateHandle списка, а черновик — в rememberSaveable. Для долговременного хранения после нового запуска потребовалось бы постоянное хранилище.
 
-### **5. ИСПОЛЬЗУЕМЫЕ КОМАНДЫ И ДЕЙСТВИЯ**
-
-В Android Studio откройте через **File → Open** папку `lab0402`, где лежит `settings.gradle.kts`. После Gradle Sync запустите Pixel 6 через Device Manager, выберите конфигурацию app и нажмите **Run ▶**. Для запуска из PowerShell откройте терминал в той же папке.
-
-```powershell
-$env:JAVA_HOME = 'C:\Program Files\Android\Android Studio\jbr'
-$env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
-$adb = "$env:ANDROID_HOME\platform-tools\adb.exe"
-& $adb devices
-.\gradlew.bat :app:assembleDebug
-.\gradlew.bat :app:installDebug
-& $adb shell am start -n com.example.navigation/.MainActivity
-& $adb logcat -s Lab04:D
-```
-
-assembleDebug создаёт APK в `app/build/outputs/apk/debug/`. installDebug устанавливает его на запущенное устройство. Перед установкой дождитесь загрузки рабочего стола Android; в выводе adb devices статус должен быть device.
-
-### **6. ВЫВОДЫ**
+### **5. ВЫВОДЫ**
 
 Три экрана объединены графом Navigation Compose внутри одной Activity. Передача id позволила открыть нужную запись после смены имени. Общие данные обновляются только по команде сохранения; отмена сохраняет прежнюю запись. События Activity и операции со стеком маршрутов можно продемонстрировать отдельно через Logcat и экранные переходы.
 
@@ -920,7 +903,3 @@ assembleDebug создаёт APK в `app/build/outputs/apk/debug/`. installDebug
 Лабораторная работа №4, методические указания по дисциплине «Программирование мобильных устройств».
 
 [Navigation Compose](https://developer.android.com/develop/ui/compose/navigation) · [Жизненный цикл Activity](https://developer.android.com/guide/components/activities/activity-lifecycle)
-
-### Лицензия
-
-MIT
