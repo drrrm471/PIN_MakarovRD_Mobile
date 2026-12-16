@@ -426,8 +426,6 @@ TaskDTO повторяет поля JSONPlaceholder. DTO содержит comple
 ```kotlin
 package com.example.todolist.data.remote
 
-import kotlinx.serialization.Serializable
-
 /**
  * DTO (Data Transfer Object) для задач из удалённого API.
  *
@@ -439,7 +437,6 @@ import kotlinx.serialization.Serializable
  * @author Макаров Р. Д. (ПИН-б-о-24-1)
  * @since 2026-12-13
  */
-@Serializable
 data class TaskDTO(
     val id: Int,
     val userId: Int,
