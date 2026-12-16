@@ -1,0 +1,34 @@
+12-13 15:46:16.515  6083  6151 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:46:18.507  6083  6151 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10 (1871ms)
+12-13 15:46:27.680  6083  6151 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=2&_limit=10
+12-13 15:46:27.772  6083  6151 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=2&_limit=10 (91ms)
+12-13 15:46:42.096  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:46:42.113  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:46:42.684  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:46:42.687  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:46:43.694  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:46:43.695  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:46:58.089  6258  6305 I okhttp.OkHttpClient: --> POST https://jsonplaceholder.typicode.com/todos
+12-13 15:46:58.100  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:46:58.625  6258  6305 I okhttp.OkHttpClient: --> POST https://jsonplaceholder.typicode.com/todos
+12-13 15:46:58.626  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:46:59.647  6258  6305 I okhttp.OkHttpClient: --> POST https://jsonplaceholder.typicode.com/todos
+12-13 15:46:59.648  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:47:10.898  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:47:10.910  6258  6305 I okhttp.OkHttpClient: <-- HTTP FAILED: java.net.UnknownHostException: Unable to resolve host "jsonplaceholder.typicode.com": No address associated with hostname
+12-13 15:47:11.431  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:47:12.736  6258  6305 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10 (1304ms)
+12-13 15:47:12.850  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=2&_limit=10
+12-13 15:47:13.063  6258  6305 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=2&_limit=10 (212ms)
+12-13 15:47:13.083  6258  6305 I okhttp.OkHttpClient: --> POST https://jsonplaceholder.typicode.com/todos
+12-13 15:47:13.271  6258  6305 I okhttp.OkHttpClient: <-- 201 https://jsonplaceholder.typicode.com/todos (187ms)
+12-13 15:47:24.835  6258  6305 I okhttp.OkHttpClient: --> DELETE https://jsonplaceholder.typicode.com/todos/201
+12-13 15:47:25.020  6258  6305 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos/201 (185ms)
+12-13 15:47:26.508  6258  6305 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=3&_limit=10
+12-13 15:47:26.709  6258  6305 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=3&_limit=10 (199ms)
+12-13 15:52:32.518  6934  6994 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10
+12-13 15:52:33.883  6934  6994 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=1&_limit=10 (1364ms)
+12-13 15:52:33.911  6934  6994 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=2&_limit=10
+12-13 15:52:34.007  6934  6994 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=2&_limit=10 (95ms)
+12-13 15:52:34.019  6934  6994 I okhttp.OkHttpClient: --> GET https://jsonplaceholder.typicode.com/todos?_page=3&_limit=10
+12-13 15:52:34.100  6934  6994 I okhttp.OkHttpClient: <-- 200 https://jsonplaceholder.typicode.com/todos?_page=3&_limit=10 (80ms)

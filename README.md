@@ -53,6 +53,10 @@
 
 ### 📁 Лабораторная работа №7 (lab0702). Асинхронность и работа с сетью. Retrofit
 - Задание: [0702_lab.md](other/tasks/0702_lab.md)
+- Отчет: [README.md](lab0702/README.md)
+- Исходный код: [MainActivity.kt](lab0702/app/src/main/java/com/example/todolist/MainActivity.kt), [AppDatabase.kt](lab0702/app/src/main/java/com/example/todolist/data/local/AppDatabase.kt), [Task.kt](lab0702/app/src/main/java/com/example/todolist/data/local/Task.kt), [TaskDao.kt](lab0702/app/src/main/java/com/example/todolist/data/local/TaskDao.kt), [ApiService.kt](lab0702/app/src/main/java/com/example/todolist/data/remote/ApiService.kt), [RetrofitClient.kt](lab0702/app/src/main/java/com/example/todolist/data/remote/RetrofitClient.kt), [RetryPolicy.kt](lab0702/app/src/main/java/com/example/todolist/data/remote/RetryPolicy.kt), [TaskDTO.kt](lab0702/app/src/main/java/com/example/todolist/data/remote/TaskDTO.kt), [TaskRepository.kt](lab0702/app/src/main/java/com/example/todolist/data/repository/TaskRepository.kt), [Theme.kt](lab0702/app/src/main/java/com/example/todolist/theme/Theme.kt), [AddTaskDialog.kt](lab0702/app/src/main/java/com/example/todolist/ui/AddTaskDialog.kt), [TaskListScreen.kt](lab0702/app/src/main/java/com/example/todolist/ui/TaskListScreen.kt), [TaskItem.kt](lab0702/app/src/main/java/com/example/todolist/ui/components/TaskItem.kt), [TaskViewModel.kt](lab0702/app/src/main/java/com/example/todolist/viewmodel/TaskViewModel.kt), [TaskViewModelFactory.kt](lab0702/app/src/main/java/com/example/todolist/viewmodel/TaskViewModelFactory.kt)
+- Скриншоты: [screenshots/](lab0702/screenshots/)
+- Журнал запросов: [network.log](lab0702/network.log)
 
 ### 📁 Лабораторная работа №8 (lab0802). Гибридные технологии и Progressive Web Apps (PWA)
 - Задание: [0802_lab.md](other/tasks/0802_lab.md)
