@@ -1,0 +1,22 @@
+{
+  "name": "pwa-todolist",
+  "version": "1.0.0",
+  "description": "PWA приложение «Список задач»",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "capacitor-add-android": "npm run build && npx cap add android",
+    "capacitor-build": "npm run build && npx cap copy android && npx cap sync android",
+    "capacitor-open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^5.7.0",
+    "@capacitor/core": "^5.7.0",
+    "@capacitor/device": "^5.0.7",
+    "@capacitor/camera": "^5.0.0",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.7.0"
+  }
+}

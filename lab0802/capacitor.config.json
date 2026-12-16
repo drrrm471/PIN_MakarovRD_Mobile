@@ -1,0 +1,20 @@
+{
+  "appId": "com.example.pwa.todolist",
+  "appName": "Список задач PWA",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#4a90d9",
+      "androidSplashResourceName": "splash"
+    }
+  }
+}

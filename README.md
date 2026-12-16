@@ -60,6 +60,11 @@
 
 ### 📁 Лабораторная работа №8 (lab0802). Гибридные технологии и Progressive Web Apps (PWA)
 - Задание: [0802_lab.md](other/tasks/0802_lab.md)
+- Отчет: [README.md](lab0802/README.md)
+- Исходный код: [index.html](lab0802/index.html), [style.css](lab0802/css/style.css), [app.js](lab0802/js/app.js), [sw.js](lab0802/sw.js), [manifest.json](lab0802/manifest.json), [server.js](lab0802/server.js), [build.js](lab0802/build.js), [Android-проект](lab0802/android/)
+- Скриншоты: [screenshots/](lab0802/screenshots/)
+- Протокол проверки: [REPORT.md](lab0802/REPORT.md)
+- Сравнение PWA и нативного приложения: [COMPARISON.md](lab0802/COMPARISON.md)
 
 ### 📁 Лабораторная работа №9 (lab0902). Итоговое занятие. Защита проекта
 - Задание: [0902_lab.md](other/tasks/0902_lab.md)
