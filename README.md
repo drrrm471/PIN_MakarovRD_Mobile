@@ -47,6 +47,9 @@
 
 ### 📁 Лабораторная работа №6 (lab0602). Локальное хранилище данных. Room Persistence Library
 - Задание: [0602_lab.md](other/tasks/0602_lab.md)
+- Отчет: [README.md](lab0602/README.md)
+- Исходный код: [MainActivity.kt](lab0602/app/src/main/java/com/example/todolist/MainActivity.kt), [AppDatabase.kt](lab0602/app/src/main/java/com/example/todolist/data/AppDatabase.kt), [Task.kt](lab0602/app/src/main/java/com/example/todolist/data/Task.kt), [TaskDao.kt](lab0602/app/src/main/java/com/example/todolist/data/TaskDao.kt), [TaskRepository.kt](lab0602/app/src/main/java/com/example/todolist/data/TaskRepository.kt), [Theme.kt](lab0602/app/src/main/java/com/example/todolist/theme/Theme.kt), [AddTaskDialog.kt](lab0602/app/src/main/java/com/example/todolist/ui/AddTaskDialog.kt), [TaskListScreen.kt](lab0602/app/src/main/java/com/example/todolist/ui/TaskListScreen.kt), [TaskItem.kt](lab0602/app/src/main/java/com/example/todolist/ui/components/TaskItem.kt), [TaskViewModel.kt](lab0602/app/src/main/java/com/example/todolist/viewmodel/TaskViewModel.kt), [TaskViewModelFactory.kt](lab0602/app/src/main/java/com/example/todolist/viewmodel/TaskViewModelFactory.kt)
+- Скриншоты: [screenshots/](lab0602/screenshots/)
 
 ### 📁 Лабораторная работа №7 (lab0702). Асинхронность и работа с сетью. Retrofit
 - Задание: [0702_lab.md](other/tasks/0702_lab.md)
